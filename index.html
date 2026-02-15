@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Novatron Arss — Data Analyst / Statistician</title>
+  <meta name="description" content="Portfolio web — Data Analyst / Statistician (Impact Evaluation, Survey Research, Rasch Modelling, DiD, Dashboarding)." />
+  <meta name="theme-color" content="#0b0f1a" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Top progress -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollBar"></div>
+  </div>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Go to top">
+        <span class="brand__mark">N</span>
+        <span class="brand__text">Novatron</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__mobile" id="mobileNav" aria-hidden="true">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__left reveal">
+          <div class="chips">
+            <span class="chip">
+              <span class="dot"></span>
+              Bogor, Indonesia
+            </span>
+            <span class="chip chip--ghost">Open to collaboration</span>
+          </div>
+
+          <h1 class="hero__title">
+            Muhammad Nachnoer<br/>
+            <span class="hero__title--accent">Novatron</span> Fitra Arss
+          </h1>
+
+          <p class="hero__subtitle">
+            <span class="mono">Data Analyst</span> / <span class="mono">Statistician</span> —
+            <span class="type" id="type"></span>
+          </p>
+
+          <p class="hero__desc">
+            Focused on data-driven research, impact evaluation, big data processing, and machine learning modelling.
+            Comfortable managing end-to-end workflows, from data cleaning and modeling to insights and dashboard/reporting.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#contact">
+              <span>Contact</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5l7 7-7 7M4 12h15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+
+            <!-- Replace resume.pdf with your file -->
+            <a class="btn btn--ghost" href="./assets/resume.pdf" target="_blank" rel="noreferrer">
+              <span>Download CV</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+
+                <a class="btn btn--ghost" href="https://www.linkedin.com/in/novatronarss95" target="_blank" rel="noreferrer">
+                <span>LinkedIn</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7H10V9h4v2.1A4.5 4.5 0 0116 8zM6 9H2v12h4V9zM4 3a2 2 0 110 4 2 2 0 010-4z" fill="currentColor"/></svg>
+                </a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__k">R / Python</div>
+              <div class="stat__v">Statistical Analysis • Machine Learning • Automation</div>
+            </div>
+            <div class="stat">
+              <div class="stat__k">Impact Evaluation</div>
+              <div class="stat__v">Rasch • DiD • IRT</div>
+            </div>
+            <div class="stat">
+              <div class="stat__k">Industry</div>
+              <div class="stat__v">Research • Media Insight</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__right reveal">
+          <div class="panel">
+            <div class="panel__header">
+              <span class="pill">Now</span>
+              <span class="panel__title">Insight & Research</span>
+            </div>
+            <div class="panel__body">
+              <div class="row">
+                <div class="label">Role</div>
+                <div class="value">Data Analyst — Dentsu Indonesia</div>
+              </div>
+              <div class="row">
+                <div class="label">Focus</div>
+                <div class="value"> Customized research, audience segementation, campaign performance, insights & reporting</div>
+              </div>
+              <div class="row">
+                <div class="label">Tooling</div>
+                <div class="value">R (MMM with Robyn), Excel, YouGov Profile & BrandIndex, Asteroid Roy Morgan, Figaro, Nielsen Arianna</div>
+              </div>
+
+              <div class="divider"></div>
+
+              <div class="mini">
+                <div class="mini__title">Core keywords</div>
+                <div class="mini__chips" id="kw"></div>
+              </div>
+            </div>
+
+            <div class="panel__glow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>About</h2>
+        </div>
+
+        <div class="grid2">
+          <div class="card reveal">
+            <h3>Profile</h3>
+            <p>
+              Statistician specializing in education impact evaluation and survey research, delivering data-driven insights 
+              for program improvement. Proficient in R and Python for statistical modeling, data processing, and dashboard reporting. 
+              Experienced in end-to-end research workflows, including Rasch Modeling and Difference-in-Differences, and previously 
+              supported SME market research using segmentation techniques (Biplot, RFM).
+            </p>
+          </div>
+
+          <div class="card reveal">
+            <h3>Background</h3>
+            <p>Bachelor's Degree of Statistics & Data Science - IPB University</p>
+            <p></p>
+            <h3>What I bring</h3>
+            <ul class="list">
+              <li>Modelling & inference (frequentist + Bayesian), panel data, optimisation.</li>
+              <li>Psychometrics & impact evaluation (IRT/PCM, Rasch, DiD; mixed-method synthesis).</li>
+              <li>End-to-end research (instrumentation, sampling, data monitoring (KoboToolbox + R), analysis, and reporting)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Experience</h2>
+        </div>
+
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Selected Projects</h2>
+        </div>
+
+        <div class="cards" id="projectsGrid"></div>
+
+        <div class="note reveal">
+          <div class="note__icon" aria-hidden="true">✦</div>
+          <div class="note__text">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Skills</h2>
+        </div>
+
+        <div class="skills" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Achievements</h2>
+        </div>
+
+        <div class="grid2">
+          <div class="card reveal">
+            <h3>International Conference on Assessment and Learning (ICAL) 2024</h3>
+            <ul class="list">
+            <li>
+                Co-author of ICAL 2024: Analyzing Indonesia PISA Mathematics Achievement Using a Cognitive Diagnostic Measurement Model.
+            </li>
+            </ul>
+            <h3>SATRIA DATA</h3>
+            <ul class="list">
+              <li>
+                Finalist Big Data Challenge 2023: YOLOv5x (car plate detection), LDA + IndoBERT/LSTM, dashboard Power BI.
+              </li>
+              <li>
+                The Most Impressive Presentation Big Data Challenge 2022: Predictive model comparison + sentiment analysis BPJS Kesehatan.
+              </li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3>Quick facts</h3>
+            <div class="facts">
+              <div class="fact">
+                <div class="fact__k mono">Primary stack</div>
+                <div class="fact__v">R, Python, Power BI/Tableau</div>
+              </div>
+              <div class="fact">
+                <div class="fact__k mono">Domains</div>
+                <div class="fact__v">Education evaluation, survey research, media insight</div>
+              </div>
+              <div class="fact">
+                <div class="fact__k mono">Strength</div>
+                <div class="fact__v">clean pipeline + modelling + storytelling</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--last">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Contact</h2>
+        </div>
+
+        <div class="grid2">
+          <div class="card reveal">
+            <h3>Reach me</h3>
+
+            <div class="contact">
+              <button class="copy" data-copy="novatronarss@gmail.com">
+                <span class="mono">Email</span>
+                <span>novatronarss@gmail.com</span>
+                <span class="copy__hint">Copy</span>
+              </button>
+
+              <a class="copy" href="https://www.linkedin.com/in/novatronarss95" target="_blank" rel="noreferrer">
+                <span class="mono">LinkedIn</span>
+                <span>@novatronarss95</span>
+                <span class="copy__hint">Open</span>
+              </a>
+
+               <a class="copy" href="https://rpubs.com/fitraArss" target="_blank" rel="noreferrer">
+                <span class="mono">RPubs</span>
+                <span>fitraArss</span>
+                <span class="copy__hint">Open</span>
+              </a>
+
+                <a class="copy" href="https://github.com/tronic95" target="_blank" rel="noreferrer">
+                <span class="mono">Github</span>
+                <span>tronic95</span>
+                <span class="copy__hint">Open</span>
+              </a>
+            </div>
+
+          </div>
+
+          <div class="card reveal">
+            <h3>Send a message</h3>
+            <form id="contactForm" class="form">
+              <label>
+                <span class="mono">Subject</span>
+                <input name="subject" required placeholder="Collaboration / Freelance / Opportunity" />
+              </label>
+              <label>
+                <span class="mono">Message</span>
+                <textarea name="message" rows="5" required placeholder="Tulis pesan lo di sini..."></textarea>
+              </label>
+              <button class="btn btn--primary" type="submit">
+                <span>Open Email Draft</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M22 2l-7 20-4-9-9-4 20-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div class="container footer__inner">
+            <span class="muted">© <span id="year"></span> Novatron. Built with vanilla HTML/CSS/JS.</span>
+            <a class="muted link" href="#top">Back to top ↑</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
